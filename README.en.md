@@ -13,7 +13,13 @@ Canonical and complete Brazilian Portuguese localization for **Silent Hill 4: Th
 
 ---
 
-## 📸 Presentation & Localized Title Screen
+## 🎥 Video Demonstration & Presentation
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=EDZT3cpwqws" target="_blank">
+    <img src="https://img.youtube.com/vi/EDZT3cpwqws/maxresdefault.jpg" alt="Silent Hill 4 Brazilian Portuguese Translation Video on YouTube" width="95%">
+  </a>
+</p>
 
 <p align="center">
   <img src="assets/silent_hill_4_the_room_title_ptbr.jpg" alt="Silent Hill 4: The Room Brazilian Portuguese Title Screen" width="95%">
@@ -23,15 +29,14 @@ Canonical and complete Brazilian Portuguese localization for **Silent Hill 4: Th
 
 ## 📋 Table of Contents
 
-1. [Presentation & Localized Title Screen](#-presentation--localized-title-screen)
+1. [Video Demonstration & Presentation](#-video-demonstration--presentation)
 2. [About the Project](#-about-the-project)
-3. [Download Version 1.0.0](#-download-version-100)
-4. [Translated Content](#-translated-content)
-5. [Installation Guide](#-installation-guide)
-6. [Restoring Original Files](#-restoring-original-files)
-7. [Compatibility & Scope](#-compatibility--scope)
-8. [Credits & Authorship](#-credits--authorship)
-9. [About the Author](#-about-the-author)
+3. [Translated Content](#-translated-content)
+4. [Installation Guide](#-installation-guide)
+5. [Restoring Original Files](#-restoring-original-files)
+6. [Compatibility & Scope](#-compatibility--scope)
+7. [Credits & Authorship](#-credits--authorship)
+8. [About the Author](#-about-the-author)
 
 ---
 
@@ -46,13 +51,6 @@ Unlike legacy translations, this release was rebuilt with technical precision:
 - **Localized Title Screen:** High-definition Portuguese graphic asset for `snap_title.bin`.
 - **Clean Structure:** Contains exclusively the 12 localized translation files—no modified EXEs or unnecessary 3rd-party binaries.
 
----
-
-## 📥 Download Version 1.0.0
-
-### [⬇️ Download Silent Hill 4: The Room PT-BR v1.0.0 (.ZIP)](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases/download/v1.0.0/Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip)
-
-> 🔗 [View full release notes on the Releases page](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases/tag/v1.0.0)
 
 ---
 
@@ -79,7 +77,7 @@ The translation localizes all game text, subtitles, menus, items, inventory desc
 
 ## 🛠️ Installation Guide
 
-1. Download [Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases/download/v1.0.0/Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip).
+1. Go to the official [Releases](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases) section of this repository and download the latest package (`Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip`).
 2. Open your Silent Hill 4: The Room root installation folder on PC:
    * **GOG Default:** `C:\GOG Games\Silent Hill 4 The Room\`
    * *(Or the folder containing `SILENT HILL 4.exe`)*.

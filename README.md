@@ -13,7 +13,13 @@ Tradução brasileira canônica e completa de **Silent Hill 4: The Room** para P
 
 ---
 
-## 📸 Apresentação & Tela de Título Localizada
+## 🎥 Vídeo Demonstrativo & Apresentação
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=EDZT3cpwqws" target="_blank">
+    <img src="https://img.youtube.com/vi/EDZT3cpwqws/maxresdefault.jpg" alt="Vídeo Demonstrativo da Tradução de Silent Hill 4 no YouTube" width="95%">
+  </a>
+</p>
 
 <p align="center">
   <img src="assets/silent_hill_4_the_room_title_ptbr.jpg" alt="Tela de Título de Silent Hill 4: The Room em Português do Brasil" width="95%">
@@ -23,15 +29,14 @@ Tradução brasileira canônica e completa de **Silent Hill 4: The Room** para P
 
 ## 📋 Índice
 
-1. [Apresentação & Tela de Título Localizada](#-apresentação--tela-de-título-localizada)
+1. [Vídeo Demonstrativo & Apresentação](#-vídeo-demonstrativo--apresentação)
 2. [Sobre o projeto](#-sobre-o-projeto)
-3. [Download da versão 1.0.0](#-download-da-versão-100)
-4. [Conteúdo traduzido](#-conteúdo-traduzido)
-5. [Como instalar](#-como-instalar)
-6. [Como restaurar os arquivos originais](#-como-restaurar-os-arquivos-originais)
-7. [Compatibilidade e escopo](#-compatibilidade-e-escopo)
-8. [Créditos e autoria](#-créditos-e-autoria)
-9. [Sobre o autor](#-sobre-o-autor)
+3. [Conteúdo traduzido](#-conteúdo-traduzido)
+4. [Como instalar](#-como-instalar)
+5. [Como restaurar os arquivos originais](#-como-restaurar-os-arquivos-originais)
+6. [Compatibilidade e escopo](#-compatibilidade-e-escopo)
+7. [Créditos e autoria](#-créditos-e-autoria)
+8. [Sobre o autor](#-sobre-o-autor)
 
 ---
 
@@ -46,15 +51,6 @@ Diferente de versões legadas ou traduções incompletas da época do lançament
 - **Tela de Título Localizada:** Arquivo gráfico `snap_title.bin` traduzido em alta definição.
 - **Estrutura Limpa:** Contém exclusivamente os 12 arquivos localizados da tradução oficial, sem alterar executáveis originais ou misturar arquivos desnecessários de terceiros.
 
----
-
-## 📥 Download da versão 1.0.0
-
-### [⬇️ Baixar Silent Hill 4: The Room PT-BR v1.0.0 (.ZIP)](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases/download/v1.0.0/Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip)
-
-> 🔗 [Ver notas da versão na página de Releases](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases/tag/v1.0.0)
-
-O arquivo ZIP contém a pasta `data/` com os 12 arquivos compilados e um arquivo de instruções rápidas `LEIA-ME.txt`.
 
 ---
 
@@ -83,7 +79,7 @@ A tradução localiza todos os textos, diálogos, legendas, menus, itens, arquiv
 
 A instalação é direta e manual, sem instaladores que modificam o registro do seu sistema:
 
-1. Baixe o pacote [Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases/download/v1.0.0/Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip).
+1. Acesse a seção oficial de [Releases](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases) deste repositório e baixe o pacote oficial mais recente (`Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip`).
 2. Abra a pasta onde o seu **Silent Hill 4: The Room** está instalado no computador:
    * **Versão GOG (Padrão):** `C:\GOG Games\Silent Hill 4 The Room\`
    * *(Ou na pasta raiz onde estiver o executável `SILENT HILL 4.exe`)*.
