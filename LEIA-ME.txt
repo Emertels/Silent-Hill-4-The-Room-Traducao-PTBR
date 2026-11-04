@@ -1,0 +1,26 @@
+================================================================================
+  SILENT HILL 4: THE ROOM — TRADUÇÃO PT-BR (v1.0.0)
+  Desenvolvido e mantido por Emerson Teles (@Emertels)
+================================================================================
+
+INSTRUÇÕES RÁPIDAS DE INSTALAÇÃO:
+
+1. Localize a pasta onde o seu jogo está instalado.
+   - Padrão GOG: C:\GOG Games\Silent Hill 4 The Room\
+   - Ou onde estiver o executável 'SILENT HILL 4.exe'.
+
+2. Copie a pasta 'data' deste pacote e cole dentro da pasta raiz do jogo.
+   - Se o Windows perguntar se deseja substituir os arquivos existentes,
+     selecione "Substituir os arquivos no destino" (Sim para todos).
+
+3. Pronto! Abra o jogo normalmente e aproveite Silent Hill 4 100% em português!
+
+DICA DE SEGURANÇA:
+Recomendamos fazer uma cópia de segurança (backup) da pasta 'data' original
+do jogo antes de substituir, caso queira voltar para o idioma original depois.
+
+================================================================================
+Comunidade Oficial & Suporte: https://emertels.github.io/discord
+Website Oficial: https://emertels.github.io
+GitHub: https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR
+================================================================================
