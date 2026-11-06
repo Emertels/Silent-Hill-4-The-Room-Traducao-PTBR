@@ -1,9 +1,5 @@
 # 🩸 Silent Hill 4: The Room — Tradução para Português do Brasil (PT-BR) 🇧🇷
 
-<p align="center">
-  <b>🇧🇷 Português</b> | <a href="README.en.md">🇺🇸 English</a>
-</p>
-
 ![Versão](https://img.shields.io/badge/Versão-v1.0.0-blue?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Português%20do%20Brasil-green?style=for-the-badge)
 ![Licença](https://img.shields.io/badge/Licença-MIT-purple?style=for-the-badge)
