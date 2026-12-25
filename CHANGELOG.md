@@ -4,6 +4,20 @@ Todas as alterações notáveis deste projeto são documentadas neste arquivo.
 
 ---
 
+## [1.1.0] — 2026-12-25
+
+### 🔧 Correções e Melhorias
+- **Alinhamento da Tela de Configuração de Botões:** Em `message_common_eu.bin` (seção 3, slot `*_g`, entrada 39), o título foi encurtado de `Configuração dos botões` (23 caracteres) para **`Config. Botões`** (14 caracteres), seguindo o padrão do francês (`Config. Boutons`), eliminando a sobreposição com o indicador `1/3` e a seta `►`.
+- **Adaptação de Mensagens Xbox → PC:** Em `message_common_eu.bin` (seção 3, slot `*_g`, entradas 252 e 297), `Disco rígido do Xbox` foi ajustado para **`Disco rígido do PC`** e `Não desligue o console Xbox.` para **`Não desligue o PC.`**.
+- **Correção Ortográfica / Capitalização:** Em `message_common_eu.bin` (seção 3, slot `*_g`, entrada 28), `Deseja Descer?` foi ajustado para **`Deseja descer?`** (1 byte alterado, `0xBC` → `0x9C`).
+- **Controle de Estilo Restaurado:** Em `message_common_eu.bin` (seção 3, slot `*_g`, entrada 293), o código `‹FFFB›` foi restaurado após `‹80›`, alinhando a assinatura de controles com os demais idiomas europeus originais sem afetar quebras de linha.
+- **Espaçamento em Tags de Cor:** Em `message_home0_g.bin` (`[25]`, `[74]`, `[75]`), `message_forest0_g.bin` (`[69]`), `message_item_msg_g.bin` (`[56]`, `[127]`, `[150]`, `[249]`, `[333]`, `[364]`, `[365]`) e `message_memo_msg_g.bin` (`[47]`), corrigidos espaços ausentes ou duplicados ao redor das tags `‹FF01›`/`‹FF09›`/`‹FF00›` (ex.: `oPapel` → `o Papel`, `PegouTaco` → `Pegou Taco`, `Sagradasno` → `Sagradas no`) e adicionado ponto final em `Camisa do Prisioneiro.`.
+- **Auditoria Completa e Paridade:** Os 11 arquivos editáveis passaram com 100% de paridade de entradas, páginas (`‹FFFF›`), alinhamento de 16 bits e *round-trip* byte a byte em comparação ao `Backup Original (Inglês).zip` (`snap_title.bin` opaco). Zero sobras de `Xbox`/alemão.
+- **Pacote Final (`1.1.0`):** `Tradução PT-BR (Emerson Teles).zip` (`350.280` bytes · SHA-256 `782B18CE68352A5295974E9259ACC25F3C41A8CDEB4A26DA969E50D24BAF702C`).
+- **Integridade Binária (`message_common_eu.bin`):** `95.146` bytes · SHA-256 `8F47B964C872738CFBC82D00B613B83D7168F329B621DF5D7282C589F975C6F2`.
+
+---
+
 ## [1.0.0] — 2026-11-04
 
 ### ✨ Lançamento Inicial Canônico
@@ -23,7 +37,7 @@ Este guia rápido reúne todas as orientações essenciais para instalar a tradu
 
 ### 1. 📂 Instalação da Tradução Passo a Passo
 
-1. Baixe o pacote oficial `Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip` na aba **Releases**.
+1. Baixe o pacote oficial `Silent.Hill.4.The.Room.Traducao.PTBR.v1.1.0.zip` na aba **Releases**.
 2. Abra o arquivo ZIP baixado.
 3. Localize onde o seu **Silent Hill 4** está instalado no PC:
    * **Padrão GOG:** `C:\GOG Games\Silent Hill 4 The Room\`

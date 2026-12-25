@@ -1,6 +1,6 @@
 # 🩸 Silent Hill 4: The Room — Tradução para Português do Brasil (PT-BR) 🇧🇷
 
-![Versão](https://img.shields.io/badge/Versão-v1.0.0-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/Versão-v1.1.0-blue?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Português%20do%20Brasil-green?style=for-the-badge)
 ![Licença](https://img.shields.io/badge/Licença-MIT-purple?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/Plataforma-PC%20%28GOG%20%2F%20Portátil%29-5B8DEF?style=for-the-badge)
@@ -75,7 +75,7 @@ A tradução localiza todos os textos, diálogos, legendas, menus, itens, arquiv
 
 A instalação é direta e manual, sem instaladores que modificam o registro do seu sistema:
 
-1. Acesse a seção oficial de [Releases](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases) deste repositório e baixe o pacote oficial mais recente (`Silent.Hill.4.The.Room.Traducao.PTBR.v1.0.0.zip`).
+1. Acesse a seção oficial de [Releases](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR/releases) deste repositório e baixe o pacote oficial mais recente (`Silent.Hill.4.The.Room.Traducao.PTBR.v1.1.0.zip`).
 2. Abra a pasta onde o seu **Silent Hill 4: The Room** está instalado no computador:
    * **Versão GOG (Padrão):** `C:\GOG Games\Silent Hill 4 The Room\`
    * *(Ou na pasta raiz onde estiver o executável `SILENT HILL 4.exe`)*.
